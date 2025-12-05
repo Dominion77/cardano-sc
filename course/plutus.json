@@ -1,0 +1,154 @@
+{
+  "preamble": {
+    "title": "herrschaft/course",
+    "description": "Aiken contracts for project 'herrschaft/course'",
+    "version": "0.0.0",
+    "plutusVersion": "v3",
+    "compiler": {
+      "name": "Aiken",
+      "version": "v1.1.19+e525483"
+    },
+    "license": "Apache-2.0"
+  },
+  "validators": [
+    {
+      "title": "always.always.mint",
+      "redeemer": {
+        "title": "_r",
+        "schema": {
+          "$ref": "#/definitions/cardano~1transaction~1Redeemer"
+        }
+      },
+      "compiledCode": "588401010029800aba2aba1aab9eaab9dab9a48888966002646465300130053754003300700398038012444b30013370e9000001c4c9289bae300a3009375400915980099b874800800e26464b30013370e900018051baa300c300d0028a518a504024601600260126ea80122c80390070c018c01c004c018004c00cdd5003452689b2b20021",
+      "hash": "7caa107893fff6846db8e4981e4d4cac2342d794931e1b4e84cfd08d"
+    },
+    {
+      "title": "always.always.spend",
+      "datum": {
+        "title": "d",
+        "schema": {
+          "$ref": "#/definitions/cardano~1transaction~1Datum"
+        }
+      },
+      "redeemer": {
+        "title": "_r",
+        "schema": {
+          "$ref": "#/definitions/cardano~1transaction~1Redeemer"
+        }
+      },
+      "compiledCode": "588401010029800aba2aba1aab9eaab9dab9a48888966002646465300130053754003300700398038012444b30013370e9000001c4c9289bae300a3009375400915980099b874800800e26464b30013370e900018051baa300c300d0028a518a504024601600260126ea80122c80390070c018c01c004c018004c00cdd5003452689b2b20021",
+      "hash": "7caa107893fff6846db8e4981e4d4cac2342d794931e1b4e84cfd08d"
+    },
+    {
+      "title": "always.always.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "compiledCode": "588401010029800aba2aba1aab9eaab9dab9a48888966002646465300130053754003300700398038012444b30013370e9000001c4c9289bae300a3009375400915980099b874800800e26464b30013370e900018051baa300c300d0028a518a504024601600260126ea80122c80390070c018c01c004c018004c00cdd5003452689b2b20021",
+      "hash": "7caa107893fff6846db8e4981e4d4cac2342d794931e1b4e84cfd08d"
+    },
+    {
+      "title": "always.alwaysW.withdraw",
+      "redeemer": {
+        "title": "_r",
+        "schema": {
+          "$ref": "#/definitions/cardano~1transaction~1Redeemer"
+        }
+      },
+      "compiledCode": "585301010029800aba2aba1aab9eaab9dab9a4888896600264653001300600198031803800cc0180092225980099b8748010c01cdd500144c928980498041baa0028b200c180300098019baa0068a4d13656400401",
+      "hash": "4ab26c95029067185f709d140300cccb15b0b20bbd62a7e9aa2e2e10"
+    },
+    {
+      "title": "always.alwaysW.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "compiledCode": "585301010029800aba2aba1aab9eaab9dab9a4888896600264653001300600198031803800cc0180092225980099b8748010c01cdd500144c928980498041baa0028b200c180300098019baa0068a4d13656400401",
+      "hash": "4ab26c95029067185f709d140300cccb15b0b20bbd62a7e9aa2e2e10"
+    },
+    {
+      "title": "always.vstingTokens.mint",
+      "redeemer": {
+        "title": "_r",
+        "schema": {
+          "$ref": "#/definitions/cardano~1transaction~1Redeemer"
+        }
+      },
+      "compiledCode": "58ef01010029800aba2aba1aba0aab9faab9eaab9dab9a4888888966002646465300130053754003370e90004c024009222598009801001c4c966002600660126ea8c8cc004004dd618071807980798059baa300e0082259800800c5300103d87a80008992cc004cdd7980818069baa3010300d375400266e9520023300f375200897ae0899ba548000cc03c0052f5c11330030033011002402c601e002806a29462c8040dd7180618049baa0048acc004cdc3a40040071323259800980218051baa300e300f0028a518a504024601a00260126ea80122c80390070c020c024004c020004c00cdd5004452689b2b200201",
+      "hash": "75b2b898fa2b7fd621344ba906a87dcb8e0dd2295df1510a49aa1791"
+    },
+    {
+      "title": "always.vstingTokens.spend",
+      "datum": {
+        "title": "d",
+        "schema": {
+          "$ref": "#/definitions/cardano~1transaction~1Datum"
+        }
+      },
+      "redeemer": {
+        "title": "_r",
+        "schema": {
+          "$ref": "#/definitions/cardano~1transaction~1Redeemer"
+        }
+      },
+      "compiledCode": "58ef01010029800aba2aba1aba0aab9faab9eaab9dab9a4888888966002646465300130053754003370e90004c024009222598009801001c4c966002600660126ea8c8cc004004dd618071807980798059baa300e0082259800800c5300103d87a80008992cc004cdd7980818069baa3010300d375400266e9520023300f375200897ae0899ba548000cc03c0052f5c11330030033011002402c601e002806a29462c8040dd7180618049baa0048acc004cdc3a40040071323259800980218051baa300e300f0028a518a504024601a00260126ea80122c80390070c020c024004c020004c00cdd5004452689b2b200201",
+      "hash": "75b2b898fa2b7fd621344ba906a87dcb8e0dd2295df1510a49aa1791"
+    },
+    {
+      "title": "always.vstingTokens.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "compiledCode": "58ef01010029800aba2aba1aba0aab9faab9eaab9dab9a4888888966002646465300130053754003370e90004c024009222598009801001c4c966002600660126ea8c8cc004004dd618071807980798059baa300e0082259800800c5300103d87a80008992cc004cdd7980818069baa3010300d375400266e9520023300f375200897ae0899ba548000cc03c0052f5c11330030033011002402c601e002806a29462c8040dd7180618049baa0048acc004cdc3a40040071323259800980218051baa300e300f0028a518a504024601a00260126ea80122c80390070c020c024004c020004c00cdd5004452689b2b200201",
+      "hash": "75b2b898fa2b7fd621344ba906a87dcb8e0dd2295df1510a49aa1791"
+    }
+  ],
+  "definitions": {
+    "Data": {
+      "title": "Data",
+      "description": "Any Plutus data."
+    },
+    "aiken/crypto/DataHash": {
+      "title": "DataHash",
+      "dataType": "bytes"
+    },
+    "cardano/transaction/Datum": {
+      "title": "Datum",
+      "description": "An output `Datum`.",
+      "anyOf": [
+        {
+          "title": "NoDatum",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": []
+        },
+        {
+          "title": "DatumHash",
+          "description": "A datum referenced by its hash digest.",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1DataHash"
+            }
+          ]
+        },
+        {
+          "title": "InlineDatum",
+          "description": "A datum completely inlined in the output.",
+          "dataType": "constructor",
+          "index": 2,
+          "fields": [
+            {
+              "$ref": "#/definitions/Data"
+            }
+          ]
+        }
+      ]
+    },
+    "cardano/transaction/Redeemer": {
+      "title": "Redeemer",
+      "description": "Any Plutus data."
+    }
+  }
+}
