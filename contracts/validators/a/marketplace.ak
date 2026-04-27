@@ -1,7 +1,7 @@
 use cardano/transaction.{InlineDatum,OutputReference, Transaction}
 use cardano/address.{VerificationKey}
 use cardano/assets
-use course/types.{MarketDatum, MarketAction, MBuy, MEdit, MDelist}
+use contracts/types.{MarketDatum, MarketAction, MBuy, MEdit, MDelist}
 use aiken/collection/list
 
 
